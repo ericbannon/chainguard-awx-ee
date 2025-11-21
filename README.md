@@ -16,7 +16,7 @@ includes:
 
 **RECCOMMNED OPTION** – Simple Dockerfile EE based on CVE-free Chainguard minimal ee image
 
-This is a plain OCI image with ansible-core, ansible-runner, Python deps, and collections, built from a Dockerfile. AWX doesn’t care how it’s built – as long as the container runs ansible-runner, it’s a valid EE. This path is simpler, more transparent, and works great with Chainguard images today.
+This is a plain OCI image with ansible-core, ansible-runner, Python deps, and collections, built from a Dockerfile. AWX doesn’t care how it’s built, as long as the container runs ansible-runner, it’s a valid EE. This path is simpler, more transparent, and works great with Chainguard images today.
 
 * 	AWX doesn’t require ansible-builder at all.
 *   Ship the Dockerfile-based EE as the primary path.
