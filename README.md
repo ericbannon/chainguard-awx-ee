@@ -43,6 +43,11 @@ If you want to align with Red Hat docs and use execution-environment.yml as the 
 docker build -t awx-ee-cg:latest .
 ```
 
+Below is an example Grype scan of the built Execution Environment.  
+This scan shows **0 vulnerabilities**, confirming the image is clean and secure.
+
+![EE Security Scan](assets/grype-scan.png)
+
 ## 3. Local integration testing
 
 ### Run the test using the perpared runner directory
