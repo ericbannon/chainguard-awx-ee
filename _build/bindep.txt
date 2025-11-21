@@ -1,0 +1,9 @@
+# System packages used by Ansible modules
+git [platform:apk]
+openssh-client [platform:apk]
+bash [platform:apk]
+
+# Optional modules
+# curl [platform:apk]
+# jq [platform:apk]
+# sshpass [platform:apk]

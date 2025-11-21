@@ -1,0 +1,17 @@
+version: 3
+
+images:
+  base_image:
+    name: cgr.dev/chainguard-private/python:latest-dev
+
+dependencies:
+  ansible_core:
+    package_pip: ansible-core==2.17.3
+  ansible_runner:
+    package_pip: ansible-runner==2.4.0
+  python: requirements.txt
+  galaxy: requirements.yml
+  # (no system: bindep.txt on purpose; we’ll just use additional_build_steps if needed)
+
+options:
+  package_manager_path: /bin/true
